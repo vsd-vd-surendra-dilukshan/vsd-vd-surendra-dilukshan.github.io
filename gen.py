@@ -68,7 +68,7 @@ head('About <span>me</span> / என்னைப் பற்றி','The short 
 <div class="ph reveal"><img src="v-d-surendra-dilukshan-vsd.jpg" width="800" height="1000" title="V.D. Surendra Dilukshan (VSD)" alt="V.D. Surendra Dilukshan (VSD), student and YouTube creator from Puttalam district, Sri Lanka"></div></div></div>
 <section><div class="wrap"><h2 class="reveal">Highlights / <span>சிறப்பம்சங்கள்</span></h2><div class="grid g3">
 <div class="card reveal"><h3>Short-film award</h3><p>Second place in the short-film category of the Chilaw Hapasanka competition (October 2026), with a cash prize and a certificate presented by the bishop.<br><small style="color:var(--mut)">சிலாபம் Hapasanka போட்டியில் குறும்படப் பிரிவில் இரண்டாம் இடம் (ஒக்டோபர் 2026).</small></p></div>
-<div class="card reveal"><h3>Debate team leader</h3><p>Leads the school debate team.<br><small style="color:var(--mut)">பாடசாலை விவாத அணியின் தலைவர்.</small></p></div>
+
 <div class="card reveal"><h3>Three channels</h3><p>Runs three YouTube channels in Tamil and English while studying in Grade 11.<br><small style="color:var(--mut)">11ஆம் வகுப்பில் படிக்கும் போதே மூன்று YouTube சேனல்களை நடத்துகிறார்.</small></p></div>
 </div></div></section>
 <section><div class="wrap"><h2 class="reveal">My <span>dream</span></h2><div class="quote reveal">I plan to study Commerce for my A/Levels, grow in the world of business, and become successful and financially strong. I will keep telling stories and making videos along the way.<br><small style="color:var(--mut)">என் கனவு: உயர்தரத்தில் வணிகப் பிரிவில் படித்து, வணிகத் துறையில் வளர்ந்து, வெற்றியும் நிதி வலிமையும் பெறுவது. ஊக்கம்: டாக்டர் ஏ.பி.ஜே. அப்துல் கலாம்.</small></div></div></section>
