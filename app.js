@@ -79,7 +79,7 @@ $$('[data-count]').forEach(function(e){var t=e.getAttribute('data-count');e.setA
 var gal=document.getElementById('gallery');
 function photos(){if(!window.PH){return setTimeout(photos,150)}
  $$('[data-ph]').forEach(function(i){i.src=PH[i.getAttribute('data-ph')]});
- if(gal){var all=[PH.hero,PH.profile].concat(PH.g);all.forEach(function(s){var i=document.createElement('img');i.src=s;i.loading='lazy';i.alt='V.D. Surendra Dilukshan (VSD)';i.onclick=function(){open(s)};gal.appendChild(i)})}
+ if(gal){$$('#gallery img').forEach(function(i){i.style.cursor='zoom-in';i.onclick=function(){open(i.src)}})}
  $$('[data-zoom]').forEach(function(i){i.onclick=function(){open(i.src)}})}
 photos();
 // observer + counters
