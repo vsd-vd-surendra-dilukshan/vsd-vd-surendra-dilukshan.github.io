@@ -1,5 +1,6 @@
 SITE='https://vsd-vd-surendra-dilukshan.github.io/'
 TA='வி.டி. சுரேந்திர திலுக்ஷன்'
+N='V.D. Surendra Dilukshan (VSD)'
 def page(slug,title,desc,body,extra_head=''):
     ld='''<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"V.D. Surendra Dilukshan","alternateName":["VSD","Surendra Dilukshan","V D Surendra Dilukshan","V.D.Surendra Dilukshan","VSD Dilukshan","%s"],"description":"V.D. Surendra Dilukshan (VSD) is a student and YouTube creator from Puttalam district, Sri Lanka. He makes Tamil O/L Science lessons, original English story videos and Tamil Catholic devotional songs, and plans to study Commerce and grow in business.","image":{"@type":"ImageObject","url":"https://vsd-vd-surendra-dilukshan.github.io/v-d-surendra-dilukshan-vsd.jpg","name":"V.D. Surendra Dilukshan (VSD) portrait","caption":"Portrait of V.D. Surendra Dilukshan (VSD)","contentUrl":"https://vsd-vd-surendra-dilukshan.github.io/v-d-surendra-dilukshan-vsd.jpg"},"url":"%s","jobTitle":"Student and YouTube creator","knowsLanguage":["ta","si","en"],"homeLocation":{"@type":"Place","address":{"@type":"PostalAddress","addressRegion":"Puttalam","addressCountry":"LK"}},"sameAs":["https://www.youtube.com/@vsdofficial1","https://www.youtube.com/@FrameboundOfficial","https://www.youtube.com/@ArulisaiCatholicTamil","https://www.facebook.com/profile.php?id=61596966186483","https://www.instagram.com/v.surendradilukshan","https://x.com/vsdDilukshan51"]}</script>'''%(TA,SITE)
     url=SITE if slug=='index' else SITE+slug+'.html'
@@ -12,13 +13,14 @@ def page(slug,title,desc,body,extra_head=''):
 <meta name="author" content="V.D. Surendra Dilukshan">
 <link rel="stylesheet" href="style.css">
 %s
+%s
 </head><body data-page="%s">
 <main>
 %s
 </main>
 <script src="photos.js"></script><script src="app.js"></script>
 </body></html>
-'''%(title,desc,url,title,desc,url,ld,slug,body)
+'''%(title,desc,url,title,desc,url,ld,extra_head,slug,body)
     open(slug+'.html','w').write(h)
 
 MOM = (
@@ -68,7 +70,6 @@ head('About <span>me</span> / என்னைப் பற்றி','The short 
 <div class="ph reveal"><img src="v-d-surendra-dilukshan-vsd.jpg" width="800" height="1000" title="V.D. Surendra Dilukshan (VSD)" alt="V.D. Surendra Dilukshan (VSD), student and YouTube creator from Puttalam district, Sri Lanka"></div></div></div>
 <section><div class="wrap"><h2 class="reveal">Highlights / <span>சிறப்பம்சங்கள்</span></h2><div class="grid g3">
 <div class="card reveal"><h3>Short-film award</h3><p>Second place in the short-film category of the Chilaw Hapasanka competition (October 2026), with a cash prize and a certificate presented by the bishop.<br><small style="color:var(--mut)">சிலாபம் Hapasanka போட்டியில் குறும்படப் பிரிவில் இரண்டாம் இடம் (ஒக்டோபர் 2026).</small></p></div>
-
 <div class="card reveal"><h3>Three channels</h3><p>Runs three YouTube channels in Tamil and English while studying in Grade 11.<br><small style="color:var(--mut)">11ஆம் வகுப்பில் படிக்கும் போதே மூன்று YouTube சேனல்களை நடத்துகிறார்.</small></p></div>
 </div></div></section>
 <section><div class="wrap"><h2 class="reveal">My <span>dream</span></h2><div class="quote reveal">I plan to study Commerce for my A/Levels, grow in the world of business, and become successful and financially strong. I will keep telling stories and making videos along the way.<br><small style="color:var(--mut)">என் கனவு: உயர்தரத்தில் வணிகப் பிரிவில் படித்து, வணிகத் துறையில் வளர்ந்து, வெற்றியும் நிதி வலிமையும் பெறுவது. ஊக்கம்: டாக்டர் ஏ.பி.ஜே. அப்துல் கலாம்.</small></div></div></section>
@@ -89,20 +90,73 @@ head('Recent <span>videos</span>','The latest uploads from each channel. Use the
 page('lessons','Study hub: Tamil O/L Science lessons | V.D. Surendra Dilukshan (VSD)','Tamil-medium G.C.E. O/L Science video lessons by VSD, grouped by Physics, Chemistry and Biology.',
 head('Study <span>hub</span>','Tamil-medium O/L Science lessons from my channel, grouped by subject. Videos are numbered by question and part, so you can follow them in order.')+'''<div class="wrap" id="lessonhub"></div><div class="wrap"><p class="note" style="margin-top:20px">All lessons are free on YouTube. These are my own videos only. No paid courses, no past-paper downloads and no outside links are listed here. Subject groups are my own sorting by topic. Videos are made with the help of AI tools (see the AI Tools page), so please check answers with your teacher and your textbook.</p><div class="row"><a class="btn" href="https://www.youtube.com/@vsdofficial1/videos">All lessons on YouTube</a></div></div>''')
 # GALLERY
+GAL_SOLO_NEW=[
+('v-d-surendra-dilukshan-vsd-2026-jersey-portrait.jpg','smiling in a dark blue jersey with a portrait print',900,1200),
+('v-d-surendra-dilukshan-vsd-2026-jersey-palm-trees.jpg','standing in a dark blue jersey among palm trees',900,1200),
+('v-d-surendra-dilukshan-vsd-2026-black-tank-top.jpg','in a black tank top among palm trees',900,1200),
+('v-d-surendra-dilukshan-vsd-2026-checked-shirt.jpg','in a brown checked shirt outdoors',900,1200),
+('v-d-surendra-dilukshan-vsd-2026-jersey-close-up.jpg','close-up in a dark blue jersey',1200,1200),
+('v-d-surendra-dilukshan-vsd-2026-black-suit.jpg','in a black suit and white shirt outdoors',900,1200),
+('v-d-surendra-dilukshan-vsd-2026-jersey-outdoor.jpg','in a dark blue jersey outdoors',900,1200),
+('v-d-surendra-dilukshan-vsd-beach-headphones.jpg','on the beach with headphones around his neck',960,1200),
+('v-d-surendra-dilukshan-vsd-2026-jersey-smile.jpg','smiling in a dark blue jersey',900,1200),
+('v-d-surendra-dilukshan-vsd-2023-black-tshirt.jpg','in a black t-shirt',1200,900),
+('v-d-surendra-dilukshan-vsd-2022-white-shirt-01.jpg','in a white shirt',675,1200),
+('v-d-surendra-dilukshan-vsd-2022-white-shirt-02.jpg','in a white shirt',675,1200),
+('v-d-surendra-dilukshan-vsd-2022-white-shirt-03.jpg','in a white shirt',675,1200),
+('v-d-surendra-dilukshan-vsd-2022-white-shirt-04.jpg','in a white shirt',675,1200),
+('v-d-surendra-dilukshan-vsd-2022-white-shirt-05.jpg','in a white shirt',675,1200),
+('v-d-surendra-dilukshan-vsd-2022-white-shirt-06.jpg','in a white shirt',675,1200),
+('v-d-surendra-dilukshan-vsd-2022-yellow-tshirt-01.jpg','in a yellow t-shirt',675,1200),
+('v-d-surendra-dilukshan-vsd-2022-yellow-tshirt-02.jpg','in a yellow t-shirt',675,1200),
+('v-d-surendra-dilukshan-vsd-2022-yellow-tshirt-03.jpg','in a yellow t-shirt',675,1200),
+('v-d-surendra-dilukshan-vsd-2022-yellow-tshirt-04.jpg','in a yellow t-shirt',675,1200),
+('v-d-surendra-dilukshan-vsd-2022-yellow-tshirt-05.jpg','in a yellow t-shirt',675,1200),
+('v-d-surendra-dilukshan-vsd-2022-yellow-tshirt-06.jpg','in a yellow t-shirt',675,1200),
+('v-d-surendra-dilukshan-vsd-2022-childhood-outdoor.jpg','as a child outdoors',900,1200),
+]
+GAL_OLD=[
+('v-d-surendra-dilukshan-vsd-01-black-hoodie.jpg','in a black hoodie and white t-shirt',640,853),
+('v-d-surendra-dilukshan-vsd-02-beach-portrait.jpg','beach portrait with headphones',520,650),
+('v-d-surendra-dilukshan-vsd-03-green-hoodie.jpg','in a green and black hoodie',520,693),
+('v-d-surendra-dilukshan-vsd-04-white-varsity-jacket.jpg','in a white and green varsity jacket',520,693),
+('v-d-surendra-dilukshan-vsd-05-x-hoodie.jpg','in a white hoodie with neon green pattern',520,693),
+('v-d-surendra-dilukshan-vsd-06-green-bomber-jacket.jpg','in a green bomber jacket',520,693),
+('v-d-surendra-dilukshan-vsd-07-brown-jacket-checked-shirt.jpg','in a brown jacket over a checked shirt',520,693),
+('v-d-surendra-dilukshan-vsd-08-dragon-hoodie.jpg','in a dragon print hoodie',520,693),
+('v-d-surendra-dilukshan-vsd-09-hills-black-hoodie.jpg','in a black hoodie with hills behind',520,693),
+('v-d-surendra-dilukshan-vsd-10-vsd-logo-hoodie.jpg','in a black VSD logo hoodie',520,693),
+('v-d-surendra-dilukshan-vsd-11-sunset-black-hoodie.jpg','in a black hoodie at sunset',520,693),
+]
+GAL_FAM=[
+('v-d-surendra-dilukshan-vsd-with-his-mother.jpg','with his mother',900,1200),
+('v-d-surendra-dilukshan-vsd-with-his-father.jpg','with his father',900,1200),
+('v-d-surendra-dilukshan-vsd-with-his-father-and-brother.jpg','with his father and brother',900,1200),
+('v-d-surendra-dilukshan-vsd-with-his-family-outdoors.jpg','with his family outdoors',900,1200),
+('v-d-surendra-dilukshan-vsd-with-his-family.jpg','with his family',900,1200),
+('v-d-surendra-dilukshan-vsd-with-his-father-2026.jpg','with his father',900,1200),
+('v-d-surendra-dilukshan-vsd-with-his-brother.jpg','with his brother',675,1200),
+('v-d-surendra-dilukshan-vsd-with-his-family-studio.jpg','with his family in a studio portrait',900,1200),
+('v-d-surendra-dilukshan-vsd-jana-nayagan-theatre.jpg',"watching Thalapathy Vijay's Jana Nayagan in the theatre",1200,900),
+('v-d-surendra-dilukshan-vsd-with-school-friends.jpg','with his school friends',640,640),
+]
+GAL_ALL=GAL_SOLO_NEW+GAL_OLD+GAL_FAM
+def gimg(f,a,w,h,z=False):
+    return '<img src="photos/%s" alt="%s %s" title="V.D. Surendra Dilukshan (VSD)" width="%d" height="%d" loading="lazy"%s>'%(f,N,a,w,h,' data-zoom' if z else '')
+def gallery_itemlist():
+    import json
+    elems=[{"@type":"ListItem","position":i+1,"item":{"@type":"ImageObject","url":SITE+"photos/"+f,"contentUrl":SITE+"photos/"+f,"name":N+" "+a,"caption":N+" "+a}} for i,(f,a,w,h) in enumerate(GAL_ALL)]
+    return '<script type="application/ld+json">'+json.dumps({"@context":"https://schema.org","@type":"ItemList","name":"Photos of V.D. Surendra Dilukshan (VSD)","description":"Photo gallery of V.D. Surendra Dilukshan (VSD), a student and YouTube creator from Puttalam district, Sri Lanka.","itemListElement":elems},ensure_ascii=False,separators=(',',':'))+'</script>'
 page('gallery','Photo gallery | V.D. Surendra Dilukshan (VSD)','Photos of V.D. Surendra Dilukshan (VSD). Click a photo to enlarge.',
-head('Photo <span>gallery</span> / புகைப்படங்கள்','Photos of V.D. Surendra Dilukshan (VSD). Click a photo to see it larger.')+'''<div class="wrap"><div class="gal reveal" id="gallery">
-<img src="photos/v-d-surendra-dilukshan-vsd-01-black-hoodie.jpg" alt="V.D. Surendra Dilukshan (VSD) in a black hoodie and white t-shirt" title="V.D. Surendra Dilukshan (VSD)" width="640" height="853" loading="lazy">
-<img src="photos/v-d-surendra-dilukshan-vsd-02-beach-portrait.jpg" alt="V.D. Surendra Dilukshan (VSD) beach portrait with headphones" title="V.D. Surendra Dilukshan (VSD)" width="520" height="650" loading="lazy">
-<img src="photos/v-d-surendra-dilukshan-vsd-03-green-hoodie.jpg" alt="V.D. Surendra Dilukshan (VSD) in a green and black hoodie" title="V.D. Surendra Dilukshan (VSD)" width="520" height="693" loading="lazy">
-<img src="photos/v-d-surendra-dilukshan-vsd-04-white-varsity-jacket.jpg" alt="V.D. Surendra Dilukshan (VSD) in a white and green varsity jacket" title="V.D. Surendra Dilukshan (VSD)" width="520" height="693" loading="lazy">
-<img src="photos/v-d-surendra-dilukshan-vsd-05-x-hoodie.jpg" alt="V.D. Surendra Dilukshan (VSD) in a white hoodie with neon green pattern" title="V.D. Surendra Dilukshan (VSD)" width="520" height="693" loading="lazy">
-<img src="photos/v-d-surendra-dilukshan-vsd-06-green-bomber-jacket.jpg" alt="V.D. Surendra Dilukshan (VSD) in a green bomber jacket" title="V.D. Surendra Dilukshan (VSD)" width="520" height="693" loading="lazy">
-<img src="photos/v-d-surendra-dilukshan-vsd-07-brown-jacket-checked-shirt.jpg" alt="V.D. Surendra Dilukshan (VSD) in a brown jacket over a checked shirt" title="V.D. Surendra Dilukshan (VSD)" width="520" height="693" loading="lazy">
-<img src="photos/v-d-surendra-dilukshan-vsd-08-dragon-hoodie.jpg" alt="V.D. Surendra Dilukshan (VSD) in a dragon print hoodie" title="V.D. Surendra Dilukshan (VSD)" width="520" height="693" loading="lazy">
-<img src="photos/v-d-surendra-dilukshan-vsd-09-hills-black-hoodie.jpg" alt="V.D. Surendra Dilukshan (VSD) in a black hoodie with hills behind" title="V.D. Surendra Dilukshan (VSD)" width="520" height="693" loading="lazy">
-<img src="photos/v-d-surendra-dilukshan-vsd-10-vsd-logo-hoodie.jpg" alt="V.D. Surendra Dilukshan (VSD) in a black VSD logo hoodie" title="V.D. Surendra Dilukshan (VSD)" width="520" height="693" loading="lazy">
-<img src="photos/v-d-surendra-dilukshan-vsd-11-sunset-black-hoodie.jpg" alt="V.D. Surendra Dilukshan (VSD) in a black hoodie at sunset" title="V.D. Surendra Dilukshan (VSD)" width="520" height="693" loading="lazy">
-</div><p class="note" style="margin-top:14px">All photos show V.D. Surendra Dilukshan (VSD), a student and YouTube creator from Puttalam district, Sri Lanka.</p></div>'''+moments())
+head('Photo <span>gallery</span> / புகைப்படங்கள்','Photos of V.D. Surendra Dilukshan (VSD). Click a photo to see it larger.')
++'<section><div class="wrap"><h2 class="reveal">VSD – என் பயணம்</h2><div class="gal reveal" id="gallery">'
++''.join(gimg(f,a,w,h) for f,a,w,h in GAL_SOLO_NEW)
++''.join(gimg(f,a,w,h) for f,a,w,h in GAL_OLD)
++'</div></div></section><section><div class="wrap"><h2 class="reveal">என் குடும்பம்</h2><div class="gal reveal" id="family-gallery">'
++''.join(gimg(f,a,w,h,True) for f,a,w,h in GAL_FAM)
++'</div><p class="note" style="margin-top:14px">All photos show V.D. Surendra Dilukshan (VSD), a student and YouTube creator from Puttalam district, Sri Lanka, some with his family and friends.</p></div></section>'
++moments(),
+gallery_itemlist())
 # JOURNEY
 page('journey','Journey | V.D. Surendra Dilukshan (VSD)','The journey of V.D. Surendra Dilukshan (VSD): from Grade 11 student to YouTube creator, with a plan to study Commerce.',
 head('My <span>journey</span>','Only things that have really happened, plus the plan.')+'''<div class="wrap"><div class="tl">
@@ -164,7 +218,6 @@ q('Can I use his photo or bio?','Yes, from the Press Kit page. Please credit V.D
 page('404','Page not found | V.D. Surendra Dilukshan (VSD)','Page not found.','<div class="wrap page-head"><h1>Page not found</h1><p>That page does not exist. <a href="index.html">Go to the home page</a>.</p></div>')
 # sitemap
 pages=['','about','channels','videos','lessons','gallery','journey','ai-tools','press','follow','faq']
-photos11=['photos/v-d-surendra-dilukshan-vsd-%02d-%s.jpg'%(i,n) for i,n in enumerate(['black-hoodie','beach-portrait','green-hoodie','white-varsity-jacket','x-hoodie','green-bomber-jacket','brown-jacket-checked-shirt','dragon-hoodie','hills-black-hoodie','vsd-logo-hoodie','sunset-black-hoodie'],1)]
 def ximg(u,t): return '<image:image><image:loc>%s%s</image:loc><image:title>%s</image:title></image:image>'%(SITE,u,t)
-imgs={'':[(photos11[0],'V.D. Surendra Dilukshan (VSD)')],'about':[('v-d-surendra-dilukshan-vsd.jpg','V.D. Surendra Dilukshan (VSD) portrait')],'gallery':[(p,'V.D. Surendra Dilukshan (VSD)') for p in photos11]}
+imgs={'':[('photos/'+GAL_OLD[0][0],'V.D. Surendra Dilukshan (VSD)')],'about':[('v-d-surendra-dilukshan-vsd.jpg','V.D. Surendra Dilukshan (VSD) portrait')],'gallery':[('photos/'+f,N+' '+a) for f,a,w,h in GAL_ALL]}
 open('sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'+''.join('<url><loc>%s%s</loc>%s</url>'%(SITE,(p+'.html') if p else '', ''.join(ximg(u,t) for u,t in imgs.get(p,[]))) for p in pages)+'</urlset>\n')
