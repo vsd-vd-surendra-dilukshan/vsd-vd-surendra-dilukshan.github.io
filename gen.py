@@ -11,7 +11,7 @@ def page(slug,title,desc,body,extra_head=''):
 <link rel="canonical" href="%s">
 <meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:type" content="website"><meta property="og:url" content="%s"><meta property="og:image" content="https://vsd-vd-surendra-dilukshan.github.io/v-d-surendra-dilukshan-vsd.jpg"><meta property="og:image:alt" content="V.D. Surendra Dilukshan (VSD) portrait"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://vsd-vd-surendra-dilukshan.github.io/v-d-surendra-dilukshan-vsd.jpg">
 <meta name="author" content="V.D. Surendra Dilukshan">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 %s
 %s
 </head><body data-page="%s">
