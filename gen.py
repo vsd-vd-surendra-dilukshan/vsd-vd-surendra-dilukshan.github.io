@@ -11,7 +11,7 @@ def page(slug,title,desc,body,extra_head=''):
 <link rel="canonical" href="%s">
 <meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:type" content="website"><meta property="og:url" content="%s"><meta property="og:image" content="https://vsd-vd-surendra-dilukshan.github.io/v-d-surendra-dilukshan-vsd.jpg"><meta property="og:image:alt" content="V.D. Surendra Dilukshan (VSD) portrait"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://vsd-vd-surendra-dilukshan.github.io/v-d-surendra-dilukshan-vsd.jpg">
 <meta name="author" content="V.D. Surendra Dilukshan">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 %s
 %s
 </head><body data-page="%s">
@@ -141,8 +141,10 @@ GAL_FAM=[
 ('v-d-surendra-dilukshan-vsd-with-school-friends.jpg','with his school friends',640,640),
 ]
 GAL_ALL=GAL_SOLO_NEW+GAL_OLD+GAL_FAM
+CAP_THEATRE='தியேட்டரில் தளபதி விஜய்யின் ஜன நாயகன் படம் பார்க்கும்போது ('+N+" watching Thalapathy Vijay's Jana Nayagan in the theatre)"
 def gimg(f,a,w,h,z=False):
-    return '<img src="photos/%s" alt="%s %s" title="V.D. Surendra Dilukshan (VSD)" width="%d" height="%d" loading="lazy"%s>'%(f,N,a,w,h,' data-zoom' if z else '')
+    cap=CAP_THEATRE if 'jana-nayagan' in f else '%s %s'%(N,a)
+    return '<figure class="gp"><img src="photos/%s" alt="%s %s" title="V.D. Surendra Dilukshan (VSD)" width="%d" height="%d" loading="lazy"%s><figcaption>%s</figcaption></figure>'%(f,N,a,w,h,' data-zoom' if z else '',cap)
 def gallery_itemlist():
     import json
     elems=[{"@type":"ListItem","position":i+1,"item":{"@type":"ImageObject","url":SITE+"photos/"+f,"contentUrl":SITE+"photos/"+f,"name":N+" "+a,"caption":N+" "+a}} for i,(f,a,w,h) in enumerate(GAL_ALL)]
