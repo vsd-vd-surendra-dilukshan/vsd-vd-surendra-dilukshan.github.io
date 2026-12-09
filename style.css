@@ -74,3 +74,6 @@ footer a{display:block;color:var(--mut);padding:2px 0}footer h4{margin:0 0 8px}.
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
 .aiw{position:relative}.aiw span{position:absolute;left:8px;right:8px;bottom:8px;background:rgba(0,0,0,.8);color:#fff;font-size:12px;line-height:1.4;padding:7px 10px;border-radius:8px}
+.gal figure.gp{margin:0 0 14px;break-inside:avoid}
+.gal figure.gp img{margin:0;display:block}
+.gal figcaption{font-size:12.5px;color:var(--mut);line-height:1.45;margin:6px 2px 0}
