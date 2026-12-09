@@ -83,7 +83,7 @@ function photos(){if(!window.PH){return setTimeout(photos,150)}
  $$('[data-zoom]').forEach(function(i){i.onclick=function(){open(i.src)}})}
 photos();
 // observer + counters
-var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');var c=x.target.querySelector('[data-t]');if(c&&!c.done){c.done=1;var t=+c.getAttribute('data-t'),k=0;var iv=setInterval(function(){k++;c.textContent=Math.round(t*k/30);if(k>=30)clearInterval(iv)},30)}}})},{threshold:.12});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');var c=x.target.querySelector('[data-t]');if(c&&!c.done){c.done=1;var t=+c.getAttribute('data-t'),k=0;var iv=setInterval(function(){k++;c.textContent=Math.round(t*k/30);if(k>=30)clearInterval(iv)},30)}}})},{threshold:0});
 function observe(){if(!io)return;$$('.reveal:not(.seen)').forEach(function(e){e.classList.add('seen');io.observe(e)})}
 observe();
 // share
